@@ -16,8 +16,8 @@ const Home = () => {
             <About />
             <PrincipalMessage />
             <Facilities />
-            <Activities />
             <Achievements />
+            <Activities />
             <GalleryPreview />
             <FeaturedNotices />
             <Testimonials />

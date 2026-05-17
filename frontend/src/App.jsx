@@ -1,7 +1,7 @@
 import React from 'react'
 import { Route, Routes } from 'react-router-dom'
-import Navbar from './components/Navbar'
-import Footer from './components/Footer'
+
+import Footer from './components/common/Footer'
 import Home from './pages/Home'
 import AboutMain from './pages/AboutUs/AboutMain'
 import AcademicsMain from './pages/Academics/AcademicsMain'
@@ -10,6 +10,7 @@ import Contact from './pages/Contact/Contact'
 import FacilitiesMain from './pages/Facilities/FacilitiesMain'
 import Gallery from './pages/Gallery/Gallery'
 import Notices from './pages/Notices/Notices'
+import Navbar from './components/common/Navbar'
 
 const App = () => {
   return (
