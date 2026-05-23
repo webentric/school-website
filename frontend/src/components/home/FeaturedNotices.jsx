@@ -394,7 +394,7 @@ function MobileNoticeCard({ notice }) {
 function UpdatesPanel() {
     return (
         <div
-            data-aos="fade-left"
+            data-aos="fade-right"
             data-aos-duration="800"
             data-aos-delay="200"
             style={{

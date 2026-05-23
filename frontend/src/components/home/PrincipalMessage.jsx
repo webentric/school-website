@@ -148,7 +148,7 @@ export default function PrincipalMessage() {
 
                             {/* Label */}
                             <div
-                                data-aos="fade-left"
+                                data-aos="fade-up"
                                 data-aos-duration="700"
                                 data-aos-delay="150"
                                 style={{
@@ -182,7 +182,7 @@ export default function PrincipalMessage() {
 
                             {/* Heading */}
                             <h2
-                                data-aos="fade-left"
+                                data-aos="fade-down"
                                 data-aos-duration="800"
                                 data-aos-delay="220"
                                 style={{
@@ -199,7 +199,7 @@ export default function PrincipalMessage() {
 
                             {/* Thin top rule */}
                             <div
-                                data-aos="fade-left"
+                                data-aos="fade-down"
                                 data-aos-duration="600"
                                 data-aos-delay="300"
                                 style={{
